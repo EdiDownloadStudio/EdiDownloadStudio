@@ -1,16 +1,15 @@
-## Hi there 👋
+# Edi Download Studio
 
-<!--
-**EdiDownloadStudio/EdiDownloadStudio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Edi Download Studio is a fast, clean digital shop built for creators. Whether you’re looking for Roblox GUI packs, WordPress themes, or starter assets, we’ve got you covered. Every download is lightweight, easy to use, and designed for both beginners and experienced creators.
 
-Here are some ideas to get you started:
+Join the growing community of creators who trust EDS for quality, performance, and simplicity. Explore our categories, grab your first pack, and see why Edi Download Studio has become the best little corner of the internet for digital resources.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What we offer
+- Roblox GUI packs  
+- WordPress themes  
+- Starter assets  
+
+### Official Links
+Website: https://edidownloadstudio.com  
+YouTube: https://youtube.com/@EdiDownloadStudio
+About Me Page: https://edidownloadstudio.com/about-edi-download-studio
